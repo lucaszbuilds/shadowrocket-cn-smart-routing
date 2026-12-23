@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "product": "CN Direct by DeepWheel",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "channel": "stable",
   "config": {
     "path": "configs/shadowrocket/CN-Direct-DeepWheel.conf",
-    "sha256": "947ebfb8376795f7a35ed9f2cd5ce8f7f2428021af57b9f37e49d7deb483655d"
+    "sha256": "01d4e1b7eee2e01a8ac2c4b6cd75dfff8a11b19ced879ea2fe29d4b86080d787"
   },
   "distribution": {
     "primary_installation": "remote_url",
@@ -18,7 +18,7 @@
     "shadowrocket_ios": "supported",
     "shadowrocket_ipados": "supported",
     "shadowrocket_macos": "supported",
-    "shadowrocket_tvos": "unverified"
+    "shadowrocket_tvos": "unsupported"
   },
   "upstreams": {
     "blackmatrix7/ios_rule_script": "e69663d642551aa3e0164a656179335a896127ad",

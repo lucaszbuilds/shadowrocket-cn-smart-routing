@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 - 2026-12-23
+
+- 新增 `stun-response-ip = 0.0.0.0` 与 `stun-response-ipv6 = ::1`，阻断 WebRTC / STUN 探测，防止访问海外 AI 与隐私敏感站点时泄露本地真实 IP；
+- 补全 Claude 登录与风控关联外围域名（`claudeusercontent.com`、`challenges.cloudflare.com`、`hcaptcha.com`、`statsigapi.net`、`statsig.com`、`intercom.io`、`stripe.com` 等）前置走代理，降低多环境风控误伤概率；
+- 在 Apple 中国大陆直连区块前新增美区 Apple TV+（`tv.apple.com` 及播放接口）与 Netflix / Disney+ 精准代理规则，避免被泛 `apple.com` 直连误杀，同时保持国区 iCloud 与国内 Apple CDN 高速直连；
+- 将 `manifest.json` 中 `shadowrocket_tvos` 按 App Store 官方 `supportedDevices` 实查结果更新为 `unsupported`。
 
 - 在安装步骤前增加 Shadowrocket 官方 App Store 入口：美区作为推荐主入口、港区作为已有账号用户的备用入口，并明确中国大陆区未上架及账号安全边界；
 - 将简体中文设为 GitHub 默认首页，按消费者决策顺序重构价值、信任证据、Star、安装、更新、分享与反馈链路；
